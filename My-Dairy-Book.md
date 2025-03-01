@@ -1,0 +1,1 @@
+You can follow my daily activities below! Enjoy reading!
